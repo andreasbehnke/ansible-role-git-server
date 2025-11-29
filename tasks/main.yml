@@ -36,9 +36,9 @@
   - name: git add authorized keys
     include_tasks: authorized_keys.yml
     vars:
-      - keys_prefix: "{{ remote_access_authorized_keys_prefix }}"
-      - authorized_users: "{{ git_user.authorized_users }}"
-      - user: "{{ git_user.name }}"
+      keys_prefix: "{{ remote_access_authorized_keys_prefix }}"
+      authorized_users: "{{ git_user.authorized_users }}"
+      user: "{{ git_user.name }}"
     loop: "{{ git_users }}"
     loop_control:
       loop_var: git_user
