@@ -1,3 +1,3 @@
 # ansible-role-git-server
 
-Create git server with SSH authentication
+Project is discontinued.
